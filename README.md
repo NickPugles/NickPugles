@@ -13,8 +13,7 @@
  </div>
  
 <div align="center">
-  <img height="180em"width="390"src="https://githubreadmestats.vercel.app/apiusername=NickPugles&show_icons=false&theme=radical&include_all_commits=true&count_private=tr"
-    />
+  <img height="180em"width="390"src="https://githubreadmestats.vercel.app/apiusername=NickPugles&show_icons=false&theme=radical&include_all_commits=true&count_private=tr"/>
   <img height="180em" width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NickPugles&layout=compact&langs_count=16&theme=radical"/>
 </div>
 
